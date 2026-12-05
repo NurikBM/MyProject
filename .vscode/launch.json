@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Clean Flutter Output",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "flutter test ${file} --reporter silent"
+    }
+  ]
+}

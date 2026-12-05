@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-void main() {
+// void main() {
   // String name = "Kayrat Nurtas";
   // int age = 40;
   // double height = 1.75;
@@ -92,7 +92,38 @@ void main() {
   //   print("${item}");
   // }
 
+
+
   // runApp(const MainApp());
+// }
+
+void main() {
+  var student = Student(name: "Алихан", course: 2, average: 4.7);
+  student.info();
+}
+
+class Student {
+  String name;
+  int course;
+  double average;
+
+  Student({required this.name, this.course = 1, this.average = 0.0});
+
+  void info() {
+    String status;
+
+    if (average >= 4.5) {
+      status = "Отличник";
+    } else if (average >= 3.5) {
+      status = "Хорошист";
+    } else if (average >= 2.5) {
+      status = "Троечник";
+    } else {
+      status = "Двоечник";
+    }
+
+    print("Студент: $name ($course курс, средний балл: $average) - $status");
+  }
 }
 
 class MainApp extends StatelessWidget {
